@@ -1,0 +1,21 @@
+{
+  "updated": "2026-11-28",
+  "period_label": "1 Jan – 28 Nov 2026",
+  "compare_label": "same period 2025",
+  "metrics": {
+    "rental_contracts": {"value": 794019, "prev": 830036},
+    "offplan_sales": {"value": 101588, "prev": 133219},
+    "secondary_sales": {"value": 44453, "prev": 63622},
+    "price_psf": {"value": 1720, "prev": 1660}
+  },
+  "psf_months": [
+    {"m": "Jun", "v": 1695}, {"m": "Jul", "v": 1691}, {"m": "Aug", "v": 1689},
+    {"m": "Sep", "v": 1656}, {"m": "Oct", "v": 1639}, {"m": "Nov", "v": 1696, "partial": true}
+  ],
+  "areas": [
+    {"name": "Business Bay", "psf": 2470, "median": 2200000, "yield": 7, "sales": 7133},
+    {"name": "Jumeirah Village Circle", "psf": 1480, "median": 1029000, "yield": 8, "sales": 10970},
+    {"name": "The Greens", "psf": 1870, "median": 1937000, "yield": 8, "sales": 468},
+    {"name": "Al Furjan", "psf": 1440, "median": 1325000, "yield": 7, "sales": 2145}
+  ]
+}
