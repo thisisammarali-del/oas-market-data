@@ -1,16 +1,16 @@
 {
-  "updated": "2026-11-29",
-  "period_label": "1 Jan – 29 Nov 2026",
+  "updated": "2026-11-30",
+  "period_label": "1 Jan – 30 Nov 2026",
   "compare_label": "same period 2025",
   "metrics": {
-    "rental_contracts": {"value": 796479, "prev": 831046},
-    "offplan_sales": {"value": 101661, "prev": 133279},
-    "secondary_sales": {"value": 44449, "prev": 63644},
+    "rental_contracts": {"value": 797480, "prev": 832504},
+    "offplan_sales": {"value": 101677, "prev": 133279},
+    "secondary_sales": {"value": 44454, "prev": 63647},
     "price_psf": {"value": 1720, "prev": 1660}
   },
   "psf_months": [
     {"m": "Jun", "v": 1695}, {"m": "Jul", "v": 1691}, {"m": "Aug", "v": 1689},
-    {"m": "Sep", "v": 1656}, {"m": "Oct", "v": 1639}, {"m": "Nov", "v": 1694, "partial": true}
+    {"m": "Sep", "v": 1656}, {"m": "Oct", "v": 1639}, {"m": "Nov", "v": 1695, "partial": true}
   ],
   "areas": [
     {"name": "Business Bay", "psf": 2470, "median": 2200000, "yield": 7, "sales": 7118},
