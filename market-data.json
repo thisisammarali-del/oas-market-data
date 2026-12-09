@@ -13,9 +13,9 @@
     {"m": "Oct", "v": 1639}, {"m": "Nov", "v": 1693}, {"m": "Dec", "v": 1769, "partial": true}
   ],
   "areas": [
-    {"name": "Business Bay", "psf": 2450, "median": 2200000, "yield": 7, "sales": 6653},
-    {"name": "Jumeirah Village Circle", "psf": 1480, "median": 1029000, "yield": 8, "sales": 10770},
-    {"name": "The Greens", "psf": 1870, "median": 1945000, "yield": 8, "sales": 466},
-    {"name": "Al Furjan", "psf": 1440, "median": 1315000, "yield": 7, "sales": 2108}
+    {"name": "Business Bay", "psf": 2450, "median": 2200000, "yield": 7, "sales": 6566},
+    {"name": "Jumeirah Village Circle", "psf": 1480, "median": 1025000, "yield": 8, "sales": 10673},
+    {"name": "The Greens", "psf": 1870, "median": 1934000, "yield": 8, "sales": 463},
+    {"name": "Al Furjan", "psf": 1440, "median": 1312000, "yield": 7, "sales": 2092}
   ]
 }
