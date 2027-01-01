@@ -1,21 +1,21 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "period_label": "1 Jan – 31 Dec 2026",
   "compare_label": "same period 2025",
   "metrics": {
-    "rental_contracts": {"value": 874470, "prev": 908927},
-    "offplan_sales": {"value": 112495, "prev": 150349},
-    "secondary_sales": {"value": 46991, "prev": 65256},
+    "rental_contracts": {"value": 875635, "prev": 909170},
+    "offplan_sales": {"value": 113047, "prev": 150038},
+    "secondary_sales": {"value": 46855, "prev": 65567},
     "price_psf": {"value": 1710, "prev": 1670}
   },
   "psf_months": [
-    {"m": "Jul", "v": 1689}, {"m": "Aug", "v": 1690}, {"m": "Sep", "v": 1657},
-    {"m": "Oct", "v": 1639}, {"m": "Nov", "v": 1693}, {"m": "Dec", "v": 1529, "partial": true}
+    {"m": "Jul", "v": 1690}, {"m": "Aug", "v": 1690}, {"m": "Sep", "v": 1659},
+    {"m": "Oct", "v": 1639}, {"m": "Nov", "v": 1693}, {"m": "Dec", "v": 1543, "partial": true}
   ],
   "areas": [
-    {"name": "Business Bay", "psf": 2430, "median": 2164000, "yield": 7, "sales": 6356},
-    {"name": "Jumeirah Village Circle", "psf": 1470, "median": 1020000, "yield": 8, "sales": 10098},
-    {"name": "The Greens", "psf": 1870, "median": 1940000, "yield": 8, "sales": 451},
-    {"name": "Al Furjan", "psf": 1420, "median": 1342000, "yield": 7, "sales": 2137}
+    {"name": "Business Bay", "psf": 2430, "median": 2161000, "yield": 7, "sales": 6375},
+    {"name": "Jumeirah Village Circle", "psf": 1470, "median": 1019000, "yield": 8, "sales": 10128},
+    {"name": "The Greens", "psf": 1870, "median": 1927000, "yield": 8, "sales": 454},
+    {"name": "Al Furjan", "psf": 1420, "median": 1341000, "yield": 7, "sales": 2136}
   ]
 }
